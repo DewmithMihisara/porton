@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dev Port Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── Header ───────────────────────────────────────────────────────── -->
+  <header class="header">
+    <h1 class="header__title">Dev Port Manager</h1>
+    <button id="btn-refresh" class="btn btn--ghost" title="Reload app list">
+      &#8635; Refresh
+    </button>
+  </header>
+
+  <main class="main">
+
+    <!-- ── Running Apps ─────────────────────────────────────────────── -->
+    <section class="card" aria-labelledby="running-heading">
+      <h2 id="running-heading" class="card__title">Running Apps</h2>
+
+      <!-- populated by app.js → renderApps() -->
+      <div id="app-list">
+        <p class="empty-state">Loading…</p>
+      </div>
+    </section>
+
+    <!-- ── Start New App ────────────────────────────────────────────── -->
+    <section class="card" aria-labelledby="start-heading">
+      <h2 id="start-heading" class="card__title">Start New App</h2>
+
+      <form id="start-form" class="start-form" novalidate>
+        <div class="form-row">
+          <label class="form-label" for="input-name">App Name</label>
+          <input
+            id="input-name"
+            class="form-input"
+            type="text"
+            placeholder="my-api"
+            autocomplete="off"
+            required
+          >
+        </div>
+
+        <div class="form-row">
+          <label class="form-label" for="input-cmd">Command</label>
+          <input
+            id="input-cmd"
+            class="form-input"
+            type="text"
+            placeholder="npm start"
+            autocomplete="off"
+            required
+          >
+        </div>
+
+        <div class="form-actions">
+          <button id="btn-start" class="btn btn--primary" type="submit">
+            Start App
+          </button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ── Toast notification ──────────────────────────────────────────── -->
+  <!-- shown/hidden by app.js → showToast() -->
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
