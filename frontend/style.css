@@ -68,11 +68,10 @@ body {
   z-index: 10;
 }
 
-.header__title {
-  font-size: var(--font-size-xl);
-  font-weight: 600;
-  letter-spacing: -0.3px;
-  color: var(--color-text);
+.header__logo {
+  height: 32px;
+  width: auto;
+  display: block;
 }
 
 /* ── Main layout ─────────────────────────────────────────────────────────── */

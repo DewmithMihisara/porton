@@ -19,6 +19,9 @@ porton/
 │   ├── index.html
 │   ├── style.css
 │   └── app.js
+├── assets/           Static assets
+│   ├── logo_white.png   White logo — use on dark backgrounds
+│   └── logo_black.png   Black logo — use on light backgrounds
 └── knowledge_hub/    Reference docs for developers and AI assistants
 ```
 
